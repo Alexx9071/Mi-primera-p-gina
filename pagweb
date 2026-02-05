@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi primera página</title>
+</head>
+<body style="background-color: #C4BD64;">
+
+
+<h1 style="color: #736731; font-family: courier new;" >Mi nombre es: Alexander Hdez</h1>
+<p style="font-family: Arial;"> Este es  mi primer sitio web :)</p>
+
+<h2 style="text-aling: center;">Datos sobre mí</h2>
+<p style="color: #DE8521; font-size:20px; text-aling: center"> Tengo 17 años y me gusta montar a caballo</p>
+<p> Me gusta mucho nadar</p>
+
+<h3> Más información</h3>
+<ul>
+    <li>Soy alumno de la prepa 1</li>
+    <li>Me gusta ir a la escuela auque hay veces que no quiero ir porque manejo del díario</li>
+</ul>
+<h4> Quién es mi artista fav?</h4>  
+ <p> Fuerza Regida</p>
+
+<iframe width="280" height="157" src="https://www.youtube.com/embed/nNUiVCKu_9Y?si=b4Sad8DrzdVH_PEf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+ <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/0ys2OFYzWYB5hRDLCsBqxt?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+ 
+</body>
+</html>
